@@ -11,4 +11,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ugurlumehm
 
 ## Siteler
 - **GitHub** — https://github.com
+- **GitHub 2** — https://github.com
 

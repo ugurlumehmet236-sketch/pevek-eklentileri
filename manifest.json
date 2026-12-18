@@ -1,6 +1,6 @@
 {
   "name": "Pêvek Eklentilerim",
-  "version": "2026.12.17",
+  "version": "2026.12.18",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "ugurlumehmet236-sketch",
   "scrapers": [
@@ -15,6 +15,28 @@
         "tv"
       ],
       "filename": "providers/github.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "github2",
+      "name": "GitHub 2",
+      "description": "github.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.3",
+      "author": "ugurlumehmet236-sketch",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/github2.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
       "contentLanguage": [
