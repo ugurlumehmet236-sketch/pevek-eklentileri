@@ -1,1 +1,45 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+        "fileHash": "sha256-b2849dfd4f84d7e52d78bf6fc5565f75279ae381cca24d9ce4fa9f7f4404afca",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ugurlumehmet236-sketch/pevek-eklentileri",
+        "fileSize": 331133,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "ugurlumehmet236-sketch"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28002,
+        "internalName": "GitHub",
+        "description": "GitHub (github.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/ugurlumehmet236-sketch/pevek-eklentileri/builds/GitHub.cs3",
+        "name": "GitHub"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+        "fileHash": "sha256-324a5f6d253e3ef31db280cacb7af33291281fcb79cbadf7b22181896e8ae7fd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ugurlumehmet236-sketch/pevek-eklentileri",
+        "fileSize": 331127,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "ugurlumehmet236-sketch"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Live"
+        ],
+        "version": 28003,
+        "internalName": "GitHub2",
+        "description": "GitHub 2 (github.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/ugurlumehmet236-sketch/pevek-eklentileri/builds/GitHub2.cs3",
+        "name": "GitHub2"
+    }
+]
